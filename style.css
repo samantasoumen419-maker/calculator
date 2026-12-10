@@ -77,6 +77,8 @@ button:hover {
     position: fixed;
     top: 20px;
     right: 25px;
+    z-index: 9999;
+    display: inline-block;
     text-decoration: none;
     background: #90d9a5;
     color: #245c3b;
@@ -86,7 +88,7 @@ button:hover {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
+    pointer-events: auto;
 }
 
 .home-btn:hover {
